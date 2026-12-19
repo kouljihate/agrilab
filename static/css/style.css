@@ -391,7 +391,7 @@ div[data-testid="stSidebarCollapsedControl"] { display: none !important; }
 }
 .footer-grid {
     display: grid;
-    grid-template-columns: 1fr auto 1.4fr;
+    grid-template-columns: 1fr auto 1fr;
     gap: 20px;
     align-items: center;
     max-width: 1200px;
@@ -400,7 +400,7 @@ div[data-testid="stSidebarCollapsedControl"] { display: none !important; }
 .footer-col { min-width: 0; }
 .footer-version-col { display: flex; justify-content: flex-start; }
 .footer-social-col { display: flex; justify-content: center; }
-.footer-copy-col { text-align: __ALIGN__; }
+.footer-copy-col { display: flex; justify-content: flex-end; text-align: end; }
 .footer-copy-col p { margin: 0; line-height: 1.5; }
 .footer h4 { color: #fff !important; font-size: 0.92rem; margin: 0 0 2px; }
 .footer p, .footer a { color: #b9d9c0 !important; font-size: 0.78rem; text-decoration: none !important; }
