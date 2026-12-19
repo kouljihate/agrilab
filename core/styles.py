@@ -39,6 +39,7 @@ def inject_css(is_ar: bool) -> None:
         "__ALIGN__": "right" if is_ar else "left",
         "__SELF__": "flex-end" if is_ar else "flex-start",
         "__HERO_P_OFFSET__": "margin-inline-start: auto;" if is_ar else "",
+        "__ROOT_FS__": "html { font-size: 19px !important; }" if is_ar else "",
     }
     for key, value in tokens.items():
         css = css.replace(key, value)
