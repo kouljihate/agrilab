@@ -9,6 +9,8 @@ CSS_DIR = STATIC_DIR / "css"
 IMG_DIR = STATIC_DIR / "img"
 
 ARABIC_FONT = FONTS_DIR / "VIP-Rawy-Regular.otf"
+LATIN_FONT = FONTS_DIR / "Comfortaa-latin.woff2"
+LATIN_FONT_EXT = FONTS_DIR / "Comfortaa-latin-ext.woff2"
 STYLE_SHEET = CSS_DIR / "style.css"
 TAILWIND_SHEET = CSS_DIR / "tailwind.css"
 LOGO = IMG_DIR / "logo.svg"

@@ -115,7 +115,7 @@ def footer(lang: str, t: dict) -> None:
                 <div class="footer-col flex justify-center">
                     <div class="socials">{socials}</div>
                 </div>
-                <div class="footer-col flex justify-end text-end">
+                <div class="footer-col flex justify-end">
                     <p>© {settings.COMPANY} · {t['footer_by']}</p>
                 </div>
             </div>

@@ -199,8 +199,11 @@ div[data-testid="stSidebarCollapsedControl"] { display: none !important; }
     align-items: center;
     max-width: 1200px;
     margin: 0 auto;
+    direction: ltr;
 }
 .footer-col { min-width: 0; }
+.footer-col:first-child { justify-content: flex-start !important; text-align: left !important; justify-self: start; }
+.footer-col:last-child { justify-content: flex-end !important; text-align: __ALIGN__; }
 .footer-bar p { color: #b9d9c0 !important; font-size: 0.78rem; margin: 0; line-height: 1.5; }
 .socials { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 .social-btn {
