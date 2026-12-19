@@ -21,11 +21,21 @@ __FONT_FACE__
 /* ---------- App shell ---------- */
 html, body { scroll-behavior: smooth; }
 .stApp {
-    background:
-        radial-gradient(1200px 500px at 85% -10%, rgba(163, 230, 53, 0.16), transparent 60%),
-        radial-gradient(900px 420px at -5% 10%, rgba(22, 163, 74, 0.10), transparent 60%),
-        var(--cream);
+    background-color: var(--cream);
+    background-image:
+        linear-gradient(rgba(246, 250, 245, 0.80), rgba(246, 250, 245, 0.88)),
+        __BG_IMAGE__;
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     direction: __DIR__;
+}
+/* Keep card surfaces clean above the photo */
+.block-container {
+    background: rgba(246, 250, 245, 0.55);
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(11, 61, 46, 0.04);
 }
 .stApp > header { background: transparent; }
 .block-container { padding-top: 148px; padding-bottom: 130px; max-width: 1200px; }

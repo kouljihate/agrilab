@@ -31,8 +31,10 @@ def _font_face(is_ar: bool) -> str:
 def inject_css(is_ar: bool) -> None:
     """Read static/css/style.css and replace its tokens for the current language."""
     css = settings.STYLE_SHEET.read_text(encoding="utf-8")
+    bg_uri = background_data_uri()
     tokens = {
         "__FONT_FACE__": _font_face(is_ar),
+        "__BG_IMAGE__": f'url("{bg_uri}")' if bg_uri else "none",
         "__DIR__": "rtl" if is_ar else "ltr",
         "__ALIGN__": "right" if is_ar else "left",
         "__SELF__": "flex-end" if is_ar else "flex-start",
@@ -41,6 +43,14 @@ def inject_css(is_ar: bool) -> None:
     for key, value in tokens.items():
         css = css.replace(key, value)
     st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
+
+
+def background_data_uri() -> str:
+    """Return the page background image as a data URI."""
+    if not settings.BACKGROUND.exists():
+        return ""
+    b64 = base64.b64encode(settings.BACKGROUND.read_bytes()).decode("ascii")
+    return f"data:image/jpeg;base64,{b64}"
 
 
 def logo_data_uri() -> str:
