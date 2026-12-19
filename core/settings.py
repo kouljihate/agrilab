@@ -10,6 +10,7 @@ IMG_DIR = STATIC_DIR / "img"
 
 ARABIC_FONT = FONTS_DIR / "VIP-Rawy-Regular.otf"
 STYLE_SHEET = CSS_DIR / "style.css"
+TAILWIND_SHEET = CSS_DIR / "tailwind.css"
 LOGO = IMG_DIR / "logo.svg"
 BACKGROUND = IMG_DIR / "background.jpg"
 

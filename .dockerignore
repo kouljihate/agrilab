@@ -1,5 +1,8 @@
 .git
 .freebuff
+node_modules
+tailwind
+package*.json
 __pycache__
 *.pyc
 *.log

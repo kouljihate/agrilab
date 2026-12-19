@@ -17,14 +17,14 @@ def render_home(lang: str, t: dict) -> None:
     strong_html = f'<p class="hero-strong">{strong}</p>' if strong else ""
     _html(
         f"""
-        <div class="hero">
-            <div class="hero-badge">🌱 {t['hero_badge']}</div>
+        <div class="ab-hero">
+            <div class="badge badge-lg hero-badge">🌱 {t['hero_badge']}</div>
             <h1>{t['hero_title']}</h1>
             <p>{t['hero_sub']}</p>
             {strong_html}
-            <div class="hero-cta">
-                <a class="btn btn-primary" href="{link(1, lang)}" target="_self">{t['hero_cta']} →</a>
-                <a class="btn btn-ghost" href="{link(3, lang)}" target="_self">{t['hero_cta2']}</a>
+            <div class="hero-cta flex gap-3 mt-6 flex-wrap">
+                <a class="btn btn-secondary rounded-full px-7 shadow-lg" href="{link(1, lang)}" target="_self">{t['hero_cta']} →</a>
+                <a class="btn btn-ghost hero-btn-ghost rounded-full px-6" href="{link(3, lang)}" target="_self">{t['hero_cta2']}</a>
             </div>
         </div>
         """
@@ -37,14 +37,18 @@ def render_home(lang: str, t: dict) -> None:
     )
     _html(
         f"""
-        <div class="grid grid-2">
-            <div class="panel">
-                <h3>🏆 {t['expertise_title']}</h3>
-                <p>{t['expertise_text']}</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="card bg-base-100 shadow-md rounded-2xl border border-base-300/60">
+                <div class="card-body text-start p-7">
+                    <h3 class="card-title text-lg font-bold text-neutral m-0 mb-2">🏆 {t['expertise_title']}</h3>
+                    <p class="text-[0.93rem] leading-relaxed text-base-content/70 m-0">{t['expertise_text']}</p>
+                </div>
             </div>
-            <div class="panel panel-accent">
-                <h3>🌍 {t['engagement_title']}</h3>
-                <p>{t['engagement_text']}</p>
+            <div class="card bg-gradient-to-br from-green-50 to-lime-100 shadow-md rounded-2xl border border-primary/20">
+                <div class="card-body text-start p-7">
+                    <h3 class="card-title text-lg font-bold text-neutral m-0 mb-2">🌍 {t['engagement_title']}</h3>
+                    <p class="text-[0.93rem] leading-relaxed text-base-content/70 m-0">{t['engagement_text']}</p>
+                </div>
             </div>
         </div>
         """
@@ -59,7 +63,7 @@ def render_home(lang: str, t: dict) -> None:
         )
     )
     action = (
-        f'<a class="btn btn-solid" href="{link(1, lang)}" target="_self">'
+        f'<a class="btn btn-primary rounded-full px-6 shadow-md" href="{link(1, lang)}" target="_self">'
         f"{t['hero_cta']} →</a>"
     )
     section(t["nav"][1], t["services_title"], t["services_intro"], action)
@@ -84,8 +88,8 @@ def render_services(lang: str, t: dict) -> None:
 def render_approach(lang: str, t: dict) -> None:
     _html(
         f"""
-        <div class="hero small">
-            <div class="hero-badge">🌿 {t['approach_title']}</div>
+        <div class="ab-hero ab-hero-sm">
+            <div class="badge badge-lg hero-badge">🌿 {t['approach_title']}</div>
             <h1>{t['approach_title']}</h1>
             <p>{t['approach_intro']}</p>
         </div>
@@ -93,14 +97,18 @@ def render_approach(lang: str, t: dict) -> None:
     )
     _html(
         f"""
-        <div class="grid grid-2">
-            <div class="panel">
-                <h3>🤝 {t['support_title']}</h3>
-                <p>{t['support_text']}</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="card bg-base-100 shadow-md rounded-2xl border border-base-300/60">
+                <div class="card-body text-start p-7">
+                    <h3 class="card-title text-lg font-bold text-neutral m-0 mb-2">🤝 {t['support_title']}</h3>
+                    <p class="text-[0.93rem] leading-relaxed text-base-content/70 m-0">{t['support_text']}</p>
+                </div>
             </div>
-            <div class="panel panel-accent">
-                <h3>🎯 {t['purpose_title']}</h3>
-                {c.why_stack(t['purpose_items'])}
+            <div class="card bg-gradient-to-br from-green-50 to-lime-100 shadow-md rounded-2xl border border-primary/20">
+                <div class="card-body text-start p-7">
+                    <h3 class="card-title text-lg font-bold text-neutral m-0 mb-1">🎯 {t['purpose_title']}</h3>
+                    {c.why_stack(t['purpose_items'])}
+                </div>
             </div>
         </div>
         """
@@ -113,7 +121,8 @@ def render_contact(lang: str, t: dict) -> None:
 
     def row(icon: str, label: str, value: str) -> str:
         return (
-            f'<div class="contact-row"><div class="contact-ico">{icon}</div>'
+            '<div class="contact-row">'
+            f'<div class="contact-ico">{icon}</div>'
             f'<div><div class="contact-lbl">{label}</div>'
             f'<div class="contact-val">{value}</div></div></div>'
         )
@@ -121,12 +130,13 @@ def render_contact(lang: str, t: dict) -> None:
     left, right = st.columns([1, 1.15], gap="large")
     with left:
         _html(
-            '<div class="contact-card">'
+            '<div class="card bg-base-100 shadow-md rounded-2xl border border-base-300/60">'
+            '<div class="card-body text-start p-7">'
             + row("📍", t["lbl_address"], settings.ADDRESS)
             + row("📞", t["lbl_phone"], " / ".join(settings.PHONES))
             + row("✉️", t["lbl_email"], " / ".join(settings.EMAILS))
             + row("🌐", t["lbl_web"], settings.DOMAIN)
-            + "</div>"
+            + "</div></div>"
         )
     with right:
         with st.container(border=True):

@@ -12,19 +12,26 @@ def link(page: int, lang: str) -> str:
 
 def _logo_img() -> str:
     uri = logo_data_uri()
-    return f'<img src="{uri}" alt="{settings.COMPANY} logo">' if uri else "🌾"
+    if uri:
+        return (
+            f'<img class="brand-logo w-10 h-10 rounded-xl shadow-md" '
+            f'src="{uri}" alt="{settings.COMPANY} logo">'
+        )
+    return "🌾"
 
 
 def topbar(lang: str, t: dict, current_page: int) -> None:
     nav_html = ""
     for i, label in enumerate(t["nav"]):
-        cls = "navlink active" if i == current_page else "navlink"
-        nav_html += f'<a class="{cls}" href="{link(i, lang)}" target="_self">{label}</a>'
+        cls = "btn btn-sm btn-primary" if i == current_page else "btn btn-sm btn-ghost"
+        nav_html += (
+            f'<a class="{cls}" href="{link(i, lang)}" target="_self">{label}</a>'
+        )
 
     short = {"fr": "FR", "en": "EN", "ar": "AR"}
     lang_html = ""
     for code in settings.LANGS.values():
-        cls = "on" if code == lang else ""
+        cls = "join-item btn btn-xs btn-neutral" if code == lang else "join-item btn btn-xs btn-ghost"
         lang_html += (
             f'<a class="{cls}" href="{link(current_page, code)}" target="_self">'
             f"{short[code]}</a>"
@@ -32,23 +39,23 @@ def topbar(lang: str, t: dict, current_page: int) -> None:
 
     html_block(
         f"""
-        <div class="topbar">
+        <nav class="topbar navbar" aria-label="AgriLab">
             <a class="brand" href="{link(0, lang)}" target="_self">
                 {_logo_img()}
                 <div>
                     <div class="brand-name">{settings.COMPANY}</div>
-                    <div class="brand-sub">{settings.DOMAIN} <span class="version-badge">v{__version__}</span></div>
+                    <div class="brand-sub">{settings.DOMAIN} <span class="badge badge-xs badge-outline badge-primary">v{__version__}</span></div>
                 </div>
             </a>
-            <div class="navlinks">{nav_html}</div>
-            <div class="langpill">{lang_html}</div>
-        </div>
+            <div class="navlinks flex items-center gap-1 flex-wrap">{nav_html}</div>
+            <div class="join">{lang_html}</div>
+        </nav>
         """
     )
 
 
 def section(kicker: str, title: str, text: str = "", action: str = "") -> None:
-    action_html = f'<div>{action}</div>' if action else ""
+    action_html = f'<div class="flex items-center">{action}</div>' if action else ""
     text_html = f"<p>{text}</p>" if text else ""
     html_block(
         f'<div class="sec"><div><div class="sec-kicker">{kicker}</div>'
@@ -59,12 +66,12 @@ def section(kicker: str, title: str, text: str = "", action: str = "") -> None:
 def cta(t: dict, lang: str) -> None:
     html_block(
         f"""
-        <div class="cta">
+        <div class="ab-cta">
             <div>
                 <h2>{t['cta_title']}</h2>
                 <p>{t['cta_text']}</p>
             </div>
-            <a class="btn btn-primary" href="{link(3, lang)}" target="_self">{t['hero_cta2']} →</a>
+            <a class="btn btn-secondary rounded-full px-7 shadow-lg" href="{link(3, lang)}" target="_self">{t['hero_cta2']} →</a>
         </div>
         """
     )
@@ -94,21 +101,21 @@ def _social_svg(name: str) -> str:
 
 def footer(lang: str, t: dict) -> None:
     socials = "".join(
-        f'<a class="social-btn" href="{url}" target="_blank" rel="noopener" '
-        f'title="{name}" aria-label="{name}">{_social_svg(name)}</a>'
+        f'<a class="social-btn btn btn-circle btn-sm btn-ghost" href="{url}" target="_blank" '
+        f'rel="noopener" title="{name}" aria-label="{name}">{_social_svg(name)}</a>'
         for name, url in settings.SOCIALS
     )
     html_block(
         f"""
-        <div class="footer">
+        <div class="footer-bar">
             <div class="footer-grid">
-                <div class="footer-col footer-version-col">
-                    <span class="version-badge">v{__version__}</span>
+                <div class="footer-col flex justify-start">
+                    <span class="badge badge-sm badge-outline border-secondary/40 bg-secondary/15 text-secondary">v{__version__}</span>
                 </div>
-                <div class="footer-col footer-social-col">
+                <div class="footer-col flex justify-center">
                     <div class="socials">{socials}</div>
                 </div>
-                <div class="footer-col footer-copy-col">
+                <div class="footer-col flex justify-end text-end">
                     <p>© {settings.COMPANY} · {t['footer_by']}</p>
                 </div>
             </div>

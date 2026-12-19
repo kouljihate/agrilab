@@ -43,7 +43,10 @@ def inject_css(is_ar: bool) -> None:
     }
     for key, value in tokens.items():
         css = css.replace(key, value)
-    st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
+    base = ""
+    if settings.TAILWIND_SHEET.exists():
+        base = settings.TAILWIND_SHEET.read_text(encoding="utf-8") + "\n"
+    st.markdown(f"<style>{base}{css}</style>", unsafe_allow_html=True)
 
 
 def background_data_uri() -> str:
