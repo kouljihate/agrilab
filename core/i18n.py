@@ -97,7 +97,7 @@ T: dict[str, dict[str, Any]] = {
         "send": "Envoyer",
         "success": "Merci ! Votre message a été envoyé (démo).",
         "more_info": "En savoir plus",
-        "footer_by": "Conception & réalisation par AGADIR CONCEPT",
+        "footer_by": "Conception & réalisation par koul",
         "services": [
             [
                 "Analyse des Métaux Lourds",
@@ -293,7 +293,7 @@ T: dict[str, dict[str, Any]] = {
         "send": "Send",
         "success": "Thank you! Your message has been sent (demo).",
         "more_info": "Learn more",
-        "footer_by": "Design & production by AGADIR CONCEPT",
+        "footer_by": "Design & production by koul",
         "services": [
             [
                 "Heavy Metals Analysis",
@@ -489,7 +489,7 @@ T: dict[str, dict[str, Any]] = {
         "send": "إرسال",
         "success": "شكراً! تم إرسال رسالتك (تجريبي).",
         "more_info": "اعرف المزيد",
-        "footer_by": "تصميم وإنتاج AGADIR CONCEPT",
+        "footer_by": "تصميم وإنتاج koul",
         "services": [
             [
                 "تحليل المعادن الثقيلة",

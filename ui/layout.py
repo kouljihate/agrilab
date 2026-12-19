@@ -106,22 +106,13 @@ def footer(lang: str, t: dict) -> None:
         f"""
         <div class="footer">
             <div class="footer-grid">
-                <div class="footer-col footer-brand-col">
-                    <div class="footer-brand">{_logo_img()}
-                        <div>
-                            <h4 style="margin:0;">{settings.COMPANY}</h4>
-                            <p style="margin:0;">{t['tagline']}</p>
-                        </div>
-                    </div>
+                <div class="footer-col footer-version-col">
                     <span class="version-badge">v{__version__}</span>
                 </div>
                 <div class="footer-col footer-social-col">
                     <div class="socials">{socials}</div>
                 </div>
-                <div class="footer-col footer-contact-col">
-                    <p>📍 {settings.ADDRESS}</p>
-                    <p>📞 {" / ".join(settings.PHONES)}</p>
-                    <p>✉️ {" / ".join(settings.EMAILS)}</p>
+                <div class="footer-col footer-copy-col">
                     <p>© {settings.COMPANY} · {t['footer_by']}</p>
                 </div>
             </div>
