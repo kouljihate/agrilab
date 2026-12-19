@@ -1,8 +1,7 @@
 """Shared layout blocks: top bar, section headings, call-to-action, footer."""
 
-import streamlit as st
-
 from core import settings
+from core.html import html_block
 from core.styles import logo_data_uri
 from core.version import __version__
 
@@ -31,7 +30,7 @@ def topbar(lang: str, t: dict, current_page: int) -> None:
             f"{short[code]}</a>"
         )
 
-    st.markdown(
+    html_block(
         f"""
         <div class="topbar">
             <a class="brand" href="{link(0, lang)}" target="_self">
@@ -44,23 +43,21 @@ def topbar(lang: str, t: dict, current_page: int) -> None:
             <div class="navlinks">{nav_html}</div>
             <div class="langpill">{lang_html}</div>
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )
 
 
 def section(kicker: str, title: str, text: str = "", action: str = "") -> None:
     action_html = f'<div>{action}</div>' if action else ""
     text_html = f"<p>{text}</p>" if text else ""
-    st.markdown(
+    html_block(
         f'<div class="sec"><div><div class="sec-kicker">{kicker}</div>'
-        f"<h2>{title}</h2>{text_html}</div>{action_html}</div>",
-        unsafe_allow_html=True,
+        f"<h2>{title}</h2>{text_html}</div>{action_html}</div>"
     )
 
 
 def cta(t: dict, lang: str) -> None:
-    st.markdown(
+    html_block(
         f"""
         <div class="cta">
             <div>
@@ -69,8 +66,7 @@ def cta(t: dict, lang: str) -> None:
             </div>
             <a class="btn btn-primary" href="{link(3, lang)}" target="_self">{t['hero_cta2']} →</a>
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )
 
 
@@ -102,7 +98,7 @@ def footer(lang: str, t: dict) -> None:
         f'title="{name}" aria-label="{name}">{_social_svg(name)}</a>'
         for name, url in settings.SOCIALS
     )
-    st.markdown(
+    html_block(
         f"""
         <div class="footer">
             <div class="footer-grid">
@@ -117,6 +113,5 @@ def footer(lang: str, t: dict) -> None:
                 </div>
             </div>
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )

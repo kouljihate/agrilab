@@ -3,12 +3,13 @@
 import streamlit as st
 
 from core import settings
+from core.html import html_block
 from ui import components as c
 from ui.layout import cta, link, section
 
 
 def _html(markup: str) -> None:
-    st.markdown(markup, unsafe_allow_html=True)
+    html_block(markup)
 
 
 def render_home(lang: str, t: dict) -> None:
