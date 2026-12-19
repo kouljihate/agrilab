@@ -61,9 +61,9 @@ def render_home(lang: str, t: dict) -> None:
         f'<a class="btn btn-solid" href="{link(1, lang)}" target="_self">'
         f"{t['hero_cta']} →</a>"
     )
-    section("Services", t["services_title"], t["services_intro"], action)
+    section(t["nav"][1], t["services_title"], t["services_intro"], action)
     _html(c.services_grid(t["services"]))
-    section("AgriLab", t["why_title"])
+    section(settings.COMPANY, t["why_title"])
     _html(c.why_grid(t["why_items"]))
     section(t["why_title"], t["testimonials_title"])
     _html(c.quotes_grid(t["testimonials"]))
@@ -121,10 +121,10 @@ def render_contact(lang: str, t: dict) -> None:
     with left:
         _html(
             '<div class="contact-card">'
-            + row("📍", "Adresse", settings.ADDRESS)
-            + row("📞", "Téléphone", " / ".join(settings.PHONES))
-            + row("✉️", "Email", " / ".join(settings.EMAILS))
-            + row("🌐", "Web", settings.DOMAIN)
+            + row("📍", t["lbl_address"], settings.ADDRESS)
+            + row("📞", t["lbl_phone"], " / ".join(settings.PHONES))
+            + row("✉️", t["lbl_email"], " / ".join(settings.EMAILS))
+            + row("🌐", t["lbl_web"], settings.DOMAIN)
             + "</div>"
         )
     with right:

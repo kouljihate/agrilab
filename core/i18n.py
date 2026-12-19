@@ -192,7 +192,12 @@ T: dict[str, dict[str, Any]] = {
         "hero_cta2": "Nous contacter",
         "contact_sub": "Une question sur vos analyses ? Notre équipe vous répond rapidement.",
         "cta_title": "Prêt à optimiser votre fertigation ?",
-        "cta_text": "Contactez AgriLab dès aujourd'hui et donnez à vos cultures la précision qu'elles méritent."
+        "cta_text": "Contactez AgriLab dès aujourd'hui et donnez à vos cultures la précision qu'elles méritent.",
+        "lbl_address": "Adresse",
+        "lbl_phone": "Téléphone",
+        "lbl_email": "Email",
+        "lbl_web": "Web",
+        "contact_heading": "Contact"
     },
     "en": {
         "title": "AgriLab | Agronomic analysis laboratory",
@@ -383,7 +388,12 @@ T: dict[str, dict[str, Any]] = {
         "hero_cta2": "Contact us",
         "contact_sub": "A question about your analyses? Our team answers you quickly.",
         "cta_title": "Ready to optimize your fertigation?",
-        "cta_text": "Contact AgriLab today and give your crops the precision they deserve."
+        "cta_text": "Contact AgriLab today and give your crops the precision they deserve.",
+        "lbl_address": "Address",
+        "lbl_phone": "Phone",
+        "lbl_email": "Email",
+        "lbl_web": "Web",
+        "contact_heading": "Contact"
     },
     "ar": {
         "title": "AgriLab | مختبر التحاليل الزراعية",
@@ -574,6 +584,11 @@ T: dict[str, dict[str, Any]] = {
         "hero_cta2": "اتصل بنا",
         "contact_sub": "لديك سؤال حول تحاليلك؟ فريقنا يجيبك بسرعة.",
         "cta_title": "هل أنت مستعد لتحسين التسميد بالري؟",
-        "cta_text": "اتصل بـ AgriLab اليوم وامنح محاصيلك الدقة التي تستحقها."
+        "cta_text": "اتصل بـ AgriLab اليوم وامنح محاصيلك الدقة التي تستحقها.",
+        "lbl_address": "العنوان",
+        "lbl_phone": "الهاتف",
+        "lbl_email": "البريد الإلكتروني",
+        "lbl_web": "الموقع",
+        "contact_heading": "اتصال"
     }
 }

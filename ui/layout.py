@@ -93,7 +93,7 @@ def footer(lang: str, t: dict) -> None:
                     {nav_links}
                 </div>
                 <div>
-                    <h4>Contact</h4>
+                    <h4>{t['contact_heading']}</h4>
                     <p>📍 {settings.ADDRESS}</p>
                     <p>📞 {" / ".join(settings.PHONES)}</p>
                     <p>✉️ {" / ".join(settings.EMAILS)}</p>
