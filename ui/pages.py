@@ -12,13 +12,15 @@ def _html(markup: str) -> None:
 
 
 def render_home(lang: str, t: dict) -> None:
+    strong = t["hero_strong"]
+    strong_html = f'<p class="hero-strong">{strong}</p>' if strong else ""
     _html(
         f"""
         <div class="hero">
             <div class="hero-badge">🌱 {t['hero_badge']}</div>
             <h1>{t['hero_title']}</h1>
             <p>{t['hero_sub']}</p>
-            <p class="hero-strong">{t['hero_strong']}</p>
+            {strong_html}
             <div class="hero-cta">
                 <a class="btn btn-primary" href="{link(1, lang)}" target="_self">{t['hero_cta']} →</a>
                 <a class="btn btn-ghost" href="{link(3, lang)}" target="_self">{t['hero_cta2']}</a>

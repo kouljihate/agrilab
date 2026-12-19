@@ -12,9 +12,9 @@ T: dict[str, dict[str, Any]] = {
             "Notre démarche",
             "Contact"
         ],
-        "hero_title": "La nutrition, mais autrement",
-        "hero_sub": "Confiez la gestion de vos cultures à des spécialistes — AgriLab, laboratoire des analyses agronomiques.",
-        "hero_strong": "Nourrir vos cultures, c'est notre spécialité.",
+        "hero_title": "De l'analyse au conseil, la science au service de vos cultures.",
+        "hero_sub": "Comprendre votre sol, votre eau, vos plantes. Agir avec précision.<br>La santé de vos cultures commence par un diagnostic.<br>Des analyses fiables, des décisions justes.<br>Cultiver en confiance : sol, eau, plantes, sous contrôle.<br>Apporter le strict nécessaire d'engrais.<br>Optimisation et réduction des frais.",
+        "hero_strong": "",
         "features": [
             [
                 "Une fertigation de précision",
@@ -203,9 +203,9 @@ T: dict[str, dict[str, Any]] = {
             "Our approach",
             "Contact"
         ],
-        "hero_title": "Nutrition, but differently",
-        "hero_sub": "Entrust the management of your crops to specialists — AgriLab, an agronomic analysis laboratory.",
-        "hero_strong": "Feeding your crops is our specialty.",
+        "hero_title": "From analysis to advice, science at the service of your crops.",
+        "hero_sub": "Understand your soil, your water, your plants. Act with precision.<br>Your crops' health starts with a diagnosis.<br>Reliable analyses, sound decisions.<br>Grow with confidence: soil, water and plants under control.<br>Apply only the fertilizer you really need.<br>Optimization and cost reduction.",
+        "hero_strong": "",
         "features": [
             [
                 "Precision fertigation",
@@ -394,9 +394,9 @@ T: dict[str, dict[str, Any]] = {
             "نهجنا",
             "اتصل بنا"
         ],
-        "hero_title": "التغذية، ولكن بشكل مختلف",
-        "hero_sub": "عهد بإدارة محاصيلك إلى متخصصين — AgriLab، مختبر التحاليل الزراعية.",
-        "hero_strong": "تغذية محاصيلك هي تخصصنا.",
+        "hero_title": "من التحليل إلى الاستشارة، العلم في خدمة محاصيلك.",
+        "hero_sub": "افهم تربتك وماءك ونباتاتك. تصرّف بدقة.<br>صحة محاصيلك تبدأ بالتشخيص.<br>تحاليل موثوقة، قرارات صائبة.<br>ازرع بثقة: التربة والماء والنباتات تحت السيطرة.<br>أضف القدر الضروري فقط من الأسمدة.<br>التحسين وتقليص التكاليف.",
+        "hero_strong": "",
         "features": [
             [
                 "تسميد بالري بدقة",
