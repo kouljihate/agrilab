@@ -6,7 +6,9 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir --index-url https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt
 
 COPY app.py .
-COPY fonts ./fonts
+COPY core ./core
+COPY ui ./ui
+COPY static ./static
 
 EXPOSE 8501
 
