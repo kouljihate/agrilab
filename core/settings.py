@@ -26,6 +26,15 @@ LANGS = {
 
 DEFAULT_LANG = "fr"
 
+SOCIALS = [
+    ("WhatsApp", "https://wa.me/212535653674"),
+    ("Facebook", "https://www.facebook.com/agrilab.ma"),
+    ("Instagram", "https://www.instagram.com/agrilab.ma"),
+    ("LinkedIn", "https://www.linkedin.com/company/agrilab-ma"),
+    ("YouTube", "https://www.youtube.com/@agrilab"),
+    ("Email", "mailto:info@agrilab.ma"),
+]
+
 SERVICE_ICONS = [
     "⚗️", "🧪", "🍃", "🌍", "🦠", "🔬", "🎓",
     "🪴", "💧", "🌱", "📊", "🚰", "🌿",
