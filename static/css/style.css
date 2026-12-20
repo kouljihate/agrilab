@@ -141,6 +141,9 @@ div[data-testid="stSidebarCollapsedControl"] { display: none !important; }
 }
 .sec p { color: var(--muted); margin: 6px 0 0; max-width: 640px; line-height: 1.6; }
 
+/* ---------- H4 elements in green ---------- */
+h4 { color: var(--green-500) !important; }
+
 /* ---------- Card titles in green ---------- */
 .card .card-title,
 .card h1, .card h2, .card h3, .card h4, .card h5,
