@@ -155,9 +155,13 @@ def render_devis(lang: str, t: dict) -> None:
     with st.container(border=True, key="devis_card"):
         st.markdown(f"#### {t['devis_title']}")
         with st.form("devis"):
-            st.text_input(t["name"])
-            st.text_input(t["email"])
-            st.text_input(t["devis_phone"])
+            col_name, col_email, col_phone = st.columns(3)
+            with col_name:
+                st.text_input(t["name"])
+            with col_email:
+                st.text_input(t["email"])
+            with col_phone:
+                st.text_input(t["devis_phone"])
             services = [s[0] for s in t["services"]]
             st.selectbox(t["devis_service"], services)
             st.text_area(t["devis_details"], height=140)
