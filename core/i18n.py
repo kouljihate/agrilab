@@ -205,7 +205,9 @@ T: dict[str, dict[str, Any]] = {
         "devis_phone": "Téléphone",
         "devis_details": "Détails de votre demande",
         "devis_send": "Demander un devis",
-        "devis_success": "Merci ! Votre demande de devis a été envoyée (démo)."
+        "devis_success": "Merci ! Votre demande de devis a été envoyée (démo).",
+        "map_title": "Nous trouver",
+        "map_open": "Ouvrir la carte"
     },
     "en": {
         "title": "AgriLab | Agronomic analysis laboratory",
@@ -409,7 +411,9 @@ T: dict[str, dict[str, Any]] = {
         "devis_phone": "Phone",
         "devis_details": "Details of your request",
         "devis_send": "Request a quote",
-        "devis_success": "Thank you! Your quote request has been sent (demo)."
+        "devis_success": "Thank you! Your quote request has been sent (demo).",
+        "map_title": "Find us",
+        "map_open": "Open the map"
     },
     "ar": {
         "title": "AgriLab | مختبر التحاليل الزراعية",
@@ -613,6 +617,8 @@ T: dict[str, dict[str, Any]] = {
         "devis_phone": "الهاتف",
         "devis_details": "تفاصيل الطلب",
         "devis_send": "اطلب عرض سعر",
-        "devis_success": "شكراً! تم إرسال طلب عرض السعر (تجريبي)."
+        "devis_success": "شكراً! تم إرسال طلب عرض السعر (تجريبي).",
+        "map_title": "موقعنا",
+        "map_open": "افتح الخريطة"
     }
 }

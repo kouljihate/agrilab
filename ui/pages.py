@@ -148,6 +148,16 @@ def render_contact(lang: str, t: dict) -> None:
                 submitted = st.form_submit_button(t["send"])
                 if submitted:
                     st.success(t["success"])
+    _html(
+        '<div class="card bg-base-100 shadow-md rounded-2xl border border-base-300/60 mt-5">'
+        '<div class="card-body text-start p-5">'
+        f'<h4 class="text-base font-bold mb-3">🗺️ {t["map_title"]}</h4>'
+        f'<div class="map-wrap"><iframe src="{settings.MAP_EMBED_URL}" loading="lazy" '
+        f'title="{t["map_title"]}" referrerpolicy="no-referrer-when-downgrade"></iframe></div>'
+        f'<a class="btn btn-sm btn-outline btn-primary rounded-full mt-3 self-start" '
+        f'href="{settings.MAP_LINK}" target="_blank" rel="noopener">{t["map_open"]} ↗</a>'
+        "</div></div>"
+    )
 
 
 def render_devis(lang: str, t: dict) -> None:

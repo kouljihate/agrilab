@@ -153,6 +153,16 @@ div[data-testid="stVerticalBlockBorderWrapper"] h3,
 div[data-testid="stVerticalBlockBorderWrapper"] h4,
 div[data-testid="stVerticalBlockBorderWrapper"] h5 { color: var(--green-500) !important; }
 
+/* ---------- Map ---------- */
+.map-wrap {
+    width: 100%;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid rgba(11, 61, 46, 0.12);
+    background: #eef5ee;
+}
+.map-wrap iframe { display: block; width: 100%; height: 340px; border: 0; }
+
 /* ---------- Devis form labels in green ---------- */
 .st-key-devis_card label,
 .st-key-devis_card [data-testid="stWidgetLabel"] p,
