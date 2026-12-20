@@ -150,6 +150,11 @@ div[data-testid="stVerticalBlockBorderWrapper"] h3,
 div[data-testid="stVerticalBlockBorderWrapper"] h4,
 div[data-testid="stVerticalBlockBorderWrapper"] h5 { color: var(--green-500) !important; }
 
+/* ---------- Devis form labels in green ---------- */
+.st-key-devis_card label,
+.st-key-devis_card [data-testid="stWidgetLabel"] p,
+.st-key-devis_card [data-testid="stWidgetLabel"] label { color: var(--green-500) !important; font-weight: 600 !important; }
+
 /* ---------- Icons / checks ---------- */
 .feat-icon {
     width: 48px; height: 48px; border-radius: 14px;

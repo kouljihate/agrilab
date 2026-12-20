@@ -152,7 +152,7 @@ def render_contact(lang: str, t: dict) -> None:
 
 def render_devis(lang: str, t: dict) -> None:
     section(t["devis_title"], t["devis_title"], t["devis_sub"])
-    with st.container(border=True):
+    with st.container(border=True, key="devis_card"):
         st.markdown(f"#### {t['devis_title']}")
         with st.form("devis"):
             st.text_input(t["name"])
