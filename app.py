@@ -23,7 +23,7 @@ st.session_state.setdefault("page", 0)
 qp = st.query_params
 if qp.get("lang") in settings.LANGS.values():
     st.session_state.lang = qp["lang"]
-if qp.get("page", "").isdigit() and 0 <= int(qp["page"]) <= 3:
+if qp.get("page", "").isdigit() and 0 <= int(qp["page"]) <= 4:
     st.session_state.page = int(qp["page"])
 
 lang = st.session_state.lang
@@ -41,6 +41,7 @@ ROUTES = {
     1: pages.render_services,
     2: pages.render_approach,
     3: pages.render_contact,
+    4: pages.render_devis,
 }
 ROUTES[page_index](lang, t)
 

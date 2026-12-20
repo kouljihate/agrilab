@@ -148,3 +148,19 @@ def render_contact(lang: str, t: dict) -> None:
                 submitted = st.form_submit_button(t["send"])
                 if submitted:
                     st.success(t["success"])
+
+
+def render_devis(lang: str, t: dict) -> None:
+    section(t["devis_title"], t["devis_title"], t["devis_sub"])
+    with st.container(border=True):
+        st.markdown(f"#### {t['devis_title']}")
+        with st.form("devis"):
+            st.text_input(t["name"])
+            st.text_input(t["email"])
+            st.text_input(t["devis_phone"])
+            services = [s[0] for s in t["services"]]
+            st.selectbox(t["devis_service"], services)
+            st.text_area(t["devis_details"], height=140)
+            submitted = st.form_submit_button(t["devis_send"])
+            if submitted:
+                st.success(t["devis_success"])

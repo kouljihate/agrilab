@@ -10,7 +10,8 @@ T: dict[str, dict[str, Any]] = {
             "Accueil",
             "Services",
             "Notre démarche",
-            "Contact"
+            "Contact",
+            "Devis"
         ],
         "hero_title": "De l'analyse au conseil, la science au service de vos cultures.",
         "hero_sub": "Comprendre votre sol, votre eau, vos plantes. Agir avec précision.<br>La santé de vos cultures commence par un diagnostic.<br>Des analyses fiables, des décisions justes.<br>Cultiver en confiance : sol, eau, plantes, sous contrôle.<br>Apporter le strict nécessaire d'engrais.<br>Optimisation et réduction des frais.",
@@ -197,7 +198,14 @@ T: dict[str, dict[str, Any]] = {
         "lbl_phone": "Téléphone",
         "lbl_email": "Email",
         "lbl_web": "Web",
-        "contact_heading": "Contact"
+        "contact_heading": "Contact",
+        "devis_title": "Demander un devis",
+        "devis_sub": "Décrivez votre besoin et notre équipe vous envoie une offre personnalisée.",
+        "devis_service": "Service souhaité",
+        "devis_phone": "Téléphone",
+        "devis_details": "Détails de votre demande",
+        "devis_send": "Demander un devis",
+        "devis_success": "Merci ! Votre demande de devis a été envoyée (démo)."
     },
     "en": {
         "title": "AgriLab | Agronomic analysis laboratory",
@@ -206,7 +214,8 @@ T: dict[str, dict[str, Any]] = {
             "Home",
             "Services",
             "Our approach",
-            "Contact"
+            "Contact",
+            "Quote"
         ],
         "hero_title": "From analysis to advice, science at the service of your crops.",
         "hero_sub": "Understand your soil, your water, your plants. Act with precision.<br>Your crops' health starts with a diagnosis.<br>Reliable analyses, sound decisions.<br>Grow with confidence: soil, water and plants under control.<br>Apply only the fertilizer you really need.<br>Optimization and cost reduction.",
@@ -393,7 +402,14 @@ T: dict[str, dict[str, Any]] = {
         "lbl_phone": "Phone",
         "lbl_email": "Email",
         "lbl_web": "Web",
-        "contact_heading": "Contact"
+        "contact_heading": "Contact",
+        "devis_title": "Request a quote",
+        "devis_sub": "Describe your need and our team sends you a personalized offer.",
+        "devis_service": "Requested service",
+        "devis_phone": "Phone",
+        "devis_details": "Details of your request",
+        "devis_send": "Request a quote",
+        "devis_success": "Thank you! Your quote request has been sent (demo)."
     },
     "ar": {
         "title": "AgriLab | مختبر التحاليل الزراعية",
@@ -402,7 +418,8 @@ T: dict[str, dict[str, Any]] = {
             "الرئيسية",
             "الخدمات",
             "نهجنا",
-            "اتصل بنا"
+            "اتصل بنا",
+            "عرض سعر"
         ],
         "hero_title": "من التحليل إلى الاستشارة، العلم في خدمة محاصيلك.",
         "hero_sub": "افهم تربتك وماءك ونباتاتك. تصرّف بدقة.<br>صحة محاصيلك تبدأ بالتشخيص.<br>تحاليل موثوقة، قرارات صائبة.<br>ازرع بثقة: التربة والماء والنباتات تحت السيطرة.<br>أضف القدر الضروري فقط من الأسمدة.<br>التحسين وتقليص التكاليف.",
@@ -589,6 +606,13 @@ T: dict[str, dict[str, Any]] = {
         "lbl_phone": "الهاتف",
         "lbl_email": "البريد الإلكتروني",
         "lbl_web": "الموقع",
-        "contact_heading": "اتصال"
+        "contact_heading": "اتصال",
+        "devis_title": "طلب عرض سعر",
+        "devis_sub": "صف حاجتك وسيرسل لك فريقنا عرضاً مخصصاً.",
+        "devis_service": "الخدمة المطلوبة",
+        "devis_phone": "الهاتف",
+        "devis_details": "تفاصيل الطلب",
+        "devis_send": "اطلب عرض سعر",
+        "devis_success": "شكراً! تم إرسال طلب عرض السعر (تجريبي)."
     }
 }
