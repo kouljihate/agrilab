@@ -141,6 +141,15 @@ div[data-testid="stSidebarCollapsedControl"] { display: none !important; }
 }
 .sec p { color: var(--muted); margin: 6px 0 0; max-width: 640px; line-height: 1.6; }
 
+/* ---------- Card titles in green ---------- */
+.card .card-title,
+.card h1, .card h2, .card h3, .card h4, .card h5,
+div[data-testid="stVerticalBlockBorderWrapper"] h1,
+div[data-testid="stVerticalBlockBorderWrapper"] h2,
+div[data-testid="stVerticalBlockBorderWrapper"] h3,
+div[data-testid="stVerticalBlockBorderWrapper"] h4,
+div[data-testid="stVerticalBlockBorderWrapper"] h5 { color: var(--green-500) !important; }
+
 /* ---------- Icons / checks ---------- */
 .feat-icon {
     width: 48px; height: 48px; border-radius: 14px;
